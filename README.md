@@ -30,46 +30,58 @@ The project focuses on a simplified single-period inventory setting.
 
 ## Dataset
 
-The project uses the **M5 Forecasting – Accuracy** dataset, based on Walmart retail sales.
+This project uses the **M5 Forecasting – Accuracy** dataset, which contains historical Walmart retail sales data.
 
-The datasets are hosted externally due to their large file sizes.
+Due to the large size of the original dataset files, they are hosted externally rather than included in this repository.
 
-### Download Datasets
+### Download the Data
 
-- Dataset 1:https://zenodo.org/records/10203108/files/calendar.csv?download=1
-- Dataset 2: https://zenodo.org/records/10203108/files/sales_train_evaluation.csv?download=1
-- Dataset 3: https://zenodo.org/records/10203108/files/sell_prices.csv?download=1
+The three required CSV files can be downloaded from the following Zenodo links:
+
+- [calendar.csv](https://zenodo.org/records/10203108/files/calendar.csv?download=1)
+- [sales_train_evaluation.csv](https://zenodo.org/records/10203108/files/sales_train_evaluation.csv?download=1)
+- [sell_prices.csv](https://zenodo.org/records/10203108/files/sell_prices.csv?download=1)
+
+[Zenodo dataset record](https://zenodo.org/records/10203108)
 
 ### Setup Instructions
 
-1. Download all three datasets using the links above.
+1. Download all three CSV files using the links above.
 2. Create a folder named `data` in the project root directory.
-3. Place all three CSV files inside the `data` folder.
-4. Run the project as described in the installation instructions.
+3. Place all three downloaded files inside the `data/` folder.
+4. Ensure that the filenames remain unchanged.
+5. Run the project using the instructions in the Installation section.
 
+The expected directory structure is:
 
-The original dataset contains daily sales, calendar information, and product prices.
+```text
+ml-inventory-optimization/
+│
+├── data/
+│   ├── calendar.csv
+│   ├── sales_train_evaluation.csv
+│   └── sell_prices.csv
+│
+├── src/
+├── results/
+├── README.md
+└── requirements.txt
+```
+
+### Dataset Scope
 
 For computational simplicity, this project focuses on:
 
-- Store: `CA_1`
-- Number of products: 10
-- Product category: Foods
-- Demand observations: daily unit sales
+- **Store:** CA_1
+- **Number of products:** 10
+- **Category:** Foods
+- **Demand frequency:** Daily unit sales
 
-The selected products are the ten highest-selling products in the selected store, based on historical sales.
+The ten products were selected based on their highest historical sales volume within store CA_1.
 
-The dataset covers the period from January 2011 to May 2016.
+The selected data covers January 2011 to May 2016.
 
-### Data Sources
-
-The M5 dataset includes:
-
-- `sales_train_evaluation.csv`
-- `calendar.csv`
-- `sell_prices.csv`
-
-The dataset is publicly available through the M5 Forecasting competition and associated data mirrors.
+The original M5 dataset includes daily sales, calendar information, and product prices.
 
 ## Methodology
 
