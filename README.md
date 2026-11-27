@@ -32,6 +32,22 @@ The project focuses on a simplified single-period inventory setting.
 
 The project uses the **M5 Forecasting – Accuracy** dataset, based on Walmart retail sales.
 
+The datasets are hosted externally due to their large file sizes.
+
+### Download Datasets
+
+- Dataset 1:https://zenodo.org/records/10203108/files/calendar.csv?download=1
+- Dataset 2: https://zenodo.org/records/10203108/files/sales_train_evaluation.csv?download=1
+- Dataset 3: https://zenodo.org/records/10203108/files/sell_prices.csv?download=1
+
+### Setup Instructions
+
+1. Download all three datasets using the links above.
+2. Create a folder named `data` in the project root directory.
+3. Place all three CSV files inside the `data` folder.
+4. Run the project as described in the installation instructions.
+
+
 The original dataset contains daily sales, calendar information, and product prices.
 
 For computational simplicity, this project focuses on:
