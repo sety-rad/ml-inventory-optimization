@@ -224,6 +224,19 @@ The test set is used for final forecasting and inventory policy evaluation.
 The test period contains 28 daily observations for each of the 10 selected products.
 
 ## Machine Learning Results
+### Validation Performance
+
+Three forecasting approaches were evaluated on the validation set: Seasonal Naive, Linear Regression, and Random Forest.
+
+| Model | MAE | RMSE | WAPE |
+|---|---:|---:|---:|
+| Random Forest | 8.360 | 11.976 | 31.458% |
+| Linear Regression | 8.639 | 12.648 | 32.509% |
+| Seasonal Naive | 9.946 | 16.489 | 37.428% |
+
+Random Forest achieved the best validation performance across all three metrics and was selected as the primary machine learning model for the final test evaluation.
+
+Linear Regression was included as a validation benchmark but was not included in the final test comparison.
 
 ### Final Test Performance
 
@@ -311,7 +324,7 @@ ml-inventory-optimization/
 │   ├── eda.py
 │   ├── feature_engineering.py
 │   ├── train_models.py
-│   ├── final_evaluation.py
+│   ├── evaluation_test.py
 │   ├── inventory_optimization.py
 │   └── create_final_charts.py
 │
